@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "vanlife",
+    "slug": "vanlife",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "vanlife",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.yu1ia.vanlife"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://fancyvanlife.netlify.app"
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactServerFunctions": true
+    },
+    "extra": {
+      "router": {
+        "origin": "https://fancyvanlife.netlify.app"
+      },
+      "eas": {
+        "projectId": "3688c47e-ed3b-4caa-b912-0b251ef88e03"
+      }
+    }
+  }
+}
